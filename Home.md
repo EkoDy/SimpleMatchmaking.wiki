@@ -1,17 +1,1 @@
-Welcome to the SimpleMatchmaking wiki!
-***
-
-
-***
-
-***
-
-***
-
-***
-
-***
-
-***
-
-***
+a
